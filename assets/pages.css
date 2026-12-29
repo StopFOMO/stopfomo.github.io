@@ -1,0 +1,22 @@
+@font-face{font-family:GoRoundHead;font-weight:700;font-display:swap;src:url(heading.ttf) format("truetype")}
+:root{--ink:#1D2044;--steam:#F1F0FB;--round:GoRoundHead,"PingFang TC","Noto Sans TC",system-ui,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.0625rem/1.8 -apple-system,"PingFang TC","Noto Sans TC","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--steam)}
+body:lang(en){line-height:1.65}
+h1,h2,.brand{font-family:var(--round);font-weight:700;text-wrap:balance}p,li{text-wrap:pretty}
+a{color:#1F5D69;text-underline-offset:.2em}:focus-visible{outline:3px solid #F08A35;outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-99em}.skip:focus{left:1rem;top:1rem;z-index:9;background:#fff;padding:.5rem 1rem}
+.wrap{width:min(68rem,100% - 2.5rem);margin-inline:auto}
+header{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;align-items:center;padding:1.25rem 0}
+.brand{font-size:1.25rem;text-decoration:none;margin-right:auto;color:inherit}
+nav{display:flex;gap:1.25rem;font-size:.9375rem}nav a{padding:.5rem 0;text-decoration:none;color:inherit}nav a:hover{text-decoration:underline}
+.draft{background:#FFE08A;color:#3A2A00;font-size:.875rem;text-align:center;padding:.4rem 1rem}
+.lede{display:grid;gap:1.5rem 4rem;align-items:center;padding:1rem 0 2.5rem}
+h1{font-size:clamp(2.1rem,5vw,3.25rem);line-height:1.2;margin:0 0 .75rem}.lede p{margin:0;max-width:36rem;font-size:1.125rem}
+.scene{width:100%;height:auto;display:block;border-radius:28px;background:#FFB48E}
+.box{background:var(--ink);color:#F7F7FF;border-radius:28px;padding:1.5rem 1.75rem;margin:0 0 3rem;max-width:44rem}
+.box h2{font-size:1.25rem;margin:0 0 .35rem}.box p{margin:0}.box a{color:#A9E6E0;overflow-wrap:anywhere}
+.read{max-width:44rem;padding-bottom:3rem}.read h2{font-size:1.4375rem;line-height:1.4;margin:2.5rem 0 .5rem}.read section:first-child h2{margin-top:0}
+.read p,.read ul,.read ol{margin:0 0 1rem}.read ul,.read ol{padding-left:1.4rem}.read li{margin:0 0 .4rem}
+footer{border-top:1px solid #C9C6E6;display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.5rem 0 2.5rem;font-size:.9375rem}footer span{margin-right:auto}
+@media(min-width:52rem){.lede{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
